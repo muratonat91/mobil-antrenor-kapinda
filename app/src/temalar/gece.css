@@ -1,0 +1,12 @@
+/* Koyu ve modern: Spor ve Fitness */
+@import "@fontsource-variable/archivo";
+@import "@fontsource-variable/instrument-sans";
+
+:root {
+  color-scheme: dark;
+  --zemin: #0d110d; --yuzey: #151a14; --yuzey-2: #1f261c; --cizgi: #303a2b; --yazi: #f3f7ee; --yazi-2: #a8b3a0;
+  --vurgu: #c6ff00; --vurgu-yazi: #0d110d; --vurgu-acik: #1d2900; --tehlike: #ff5d5d; --basari: #3dff9e; --uyari: #ffd028;
+  --serit: #c6ff00; --serit-yazi: #0d110d; --ek: #f3f7ee; --ek-yazi: #0d110d;
+  --govde: "Instrument Sans Variable", system-ui, sans-serif; --baslik: "Archivo Variable", system-ui, sans-serif; --baslik-aralik: -.045em; --baslik-kalin: 900;
+  --kose: 2px; --golge: 0 6px 24px rgba(0,0,0,0.55); --golge-ust: 0 -10px 40px rgba(0,0,0,0.8);
+}

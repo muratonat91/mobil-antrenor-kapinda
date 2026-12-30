@@ -1,0 +1,12 @@
+/* Zarif ve sakin: guzellik, moda, dugun, taki, otel */
+@import "@fontsource/young-serif";
+@import "@fontsource-variable/hanken-grotesk";
+
+:root {
+  color-scheme: light;
+  --zemin: #f8f2f5; --yuzey: #ffffff; --yuzey-2: #f0e4ea; --cizgi: #e2d0d9; --yazi: #2a0f1d; --yazi-2: #6d4f5e;
+  --vurgu: #8c1d4f; --vurgu-yazi: #ffffff; --vurgu-acik: #fbdde9; --tehlike: #b3261e; --basari: #0b6b46; --uyari: #855300;
+  --serit: #4a1230; --serit-yazi: #ffedf5; --ek: #f3b8c8; --ek-yazi: #3f0c22;
+  --govde: "Hanken Grotesk Variable", system-ui, sans-serif; --baslik: "Young Serif", Georgia, serif; --baslik-aralik: -.02em; --baslik-kalin: 400;
+  --kose: .125rem; --golge: 0 1px 2px rgb(10 16 28 / .06); --golge-ust: 0 22px 56px -16px rgb(10 16 28 / .32);
+}
